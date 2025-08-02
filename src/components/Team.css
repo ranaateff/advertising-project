@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+
+.Team-section {
+  display: flex;
+  gap: 3rem;
+  margin-top: 120px;
+}
+.header {
+  font-weight: 500;
+  font-family: "Space Grotesk";
+  font-size: 40px;
+  background-color: #b9ff66;
+  padding: 6px 6px;
+  border-radius: 7px;
+  line-height: 100%;
+}
+
+.Team-intro {
+  font-weight: 400;
+  font-family: "Space Grotesk";
+  font-size: 18px;
+  max-width: 480px;
+  max-height: 46px;
+  margin-top: 2px;
+}
+.team-button:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+  color: #ffffff;
+}

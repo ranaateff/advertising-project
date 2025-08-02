@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+
+.Case-section {
+  display: flex;
+  gap: 3rem;
+  margin-top: 120px;
+}
+.header {
+  font-weight: 500;
+  font-family: "Space Grotesk";
+  font-size: 40px;
+  background-color: #b9ff66;
+  padding: 6px 6px;
+  border-radius: 7px;
+  line-height: 100%;
+}
+
+.Case-intro {
+  font-weight: 400;
+  font-family: "Space Grotesk";
+  font-size: 18px;
+  max-width: 580px;
+  max-height: 46px;
+  margin-top: 2px;
+}
+.link-hover {
+  font-family: "Space Grotesk";
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #b9ff66;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.link-hover:hover {
+  color: #89cc30;
+  text-decoration: underline;
+}
+.horizontal-scroll-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 1rem;
+}
+
+.case-card {
+  flex: 0 0 85%;
+  background-color: #191a23;
+  border-radius: 30px;
+  padding: 20px;
+  scroll-snap-align: start;
+  font-family: "Space Grotesk";
+  font-size: 16px;
+  font-weight: 400;
+  min-height: 150px;
+}
+ .case-studies-mob{
+  margin-top: 40px;
+ }
+
+ 

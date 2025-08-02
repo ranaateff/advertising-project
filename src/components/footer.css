@@ -1,0 +1,42 @@
+.custom-input::placeholder {
+  color: white;
+ font-size: 18px;
+ line-height: 100%;
+ font-family:"Space Grotesk" ;
+ font-weight: 400;
+}
+
+.custom-btn{
+color: black;
+ font-size: 20px;
+ line-height: 28px;
+ font-family:"Space Grotesk" ;
+ font-weight: 400;
+ background-color: #B9FF66;
+ padding: 20px 35px;
+ gap:10px;
+ border-radius: 14px;
+}
+
+.footer-icons a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-icons a:hover {
+  color: #B9FF66;     
+  transform: scale(1.2); 
+}
+
+.footer-links a {
+  
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  transition: color 0.3s ease, text-decoration-color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #B9FF66;
+  text-decoration-color: #B9FF66;
+  cursor: pointer;
+}
+
